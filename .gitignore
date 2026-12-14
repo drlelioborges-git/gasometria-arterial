@@ -7,3 +7,13 @@ dev-dist
 playwright-report
 test-results
 tsconfig.tsbuildinfo
+
+# Segredos e ambiente local. Nunca versionar.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+.vercel
+.wrangler

@@ -1,0 +1,45 @@
+name: Erro
+description: O aplicativo se comportou de um jeito inesperado.
+title: "[erro] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use só valores inventados. Não cole foto de laudo real, nome, prontuário, CPF, telefone ou qualquer dado que identifique um paciente.
+  - type: checkboxes
+    id: sem-paciente
+    attributes:
+      label: Privacidade
+      options:
+        - label: Confirmo que este relato não contém dado de paciente nem foto de laudo real.
+          required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: Descreva o resultado na tela e o que você esperava.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Digitar valores (sintéticos)…
+        2. Tocar em Interpretar…
+    validations:
+      required: true
+  - type: textarea
+    id: valores
+    attributes:
+      label: Valores sintéticos usados
+      description: pH, PaCO2, HCO3 e o que mais fizer parte do caso. Não use um laudo de verdade.
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Aparelho e navegador
+      placeholder: "Chrome no Android 14"
+    validations:
+      required: true

@@ -1,0 +1,45 @@
+name: Sugestão clínica ou funcionalidade
+description: Propor um ajuste de conta, de texto clínico ou de uso do aplicativo.
+title: "[sugestão] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sugestão de fórmula, faixa, texto ou fluxo. Não inclua caso real, foto de laudo ou identificador de paciente. Se a conta mudar, traga a referência para o mantenedor conferir.
+  - type: checkboxes
+    id: sem-paciente
+    attributes:
+      label: Privacidade
+      options:
+        - label: Confirmo que esta sugestão não contém dado de paciente nem foto de laudo real.
+          required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Sugestão clínica (fórmula, faixa, texto da leitura)
+        - Funcionalidade ou melhoria de uso
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: O que deveria mudar e por quê, do ponto de vista de quem usa na beira do leito ou no estudo.
+    validations:
+      required: true
+  - type: textarea
+    id: referencia
+    attributes:
+      label: Referência
+      description: Se a sugestão mexe numa conta, cite a fonte. Não é obrigatório para ajuste de tela ou de texto.
+    validations:
+      required: false
+  - type: textarea
+    id: exemplo
+    attributes:
+      label: Exemplo com números inventados
+      description: Opcional. Mostre a entrada e a leitura que você espera.
+    validations:
+      required: false
